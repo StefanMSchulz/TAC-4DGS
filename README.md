@@ -19,10 +19,10 @@
 </p>
 
 <p align="center">
-  <a href="https://stefanmschulz.github.io/certificates/tac4dgs.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn_paper_dark.png"><img src="assets/readme/btn_paper_light.png" height="47" alt="Paper"></picture></a>
+  <a href="https://openaccess.thecvf.com/content/WACV2027/papers/Schulz_TAC-4DGS_Trajectory-Aware_Compression_for_Rate-Distortion_Optimized_4D_Gaussian_Splatting_WACV_2027_paper.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn_paper_dark.png"><img src="assets/readme/btn_paper_light.png" height="47" alt="Paper"></picture></a>
   <a href="https://stefanmschulz.github.io/TAC-4DGS_webpage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn_project_dark.png"><img src="assets/readme/btn_project_light.png" height="47" alt="Project page"></picture></a>
   <a href="https://huggingface.co/StefanMS/TAC-4DGS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn_models_dark.png"><img src="assets/readme/btn_models_light.png" height="47" alt="Models on Hugging Face"></picture></a>
-  <a href="https://stefanmschulz.github.io/TAC-4DGS_webpage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn_arxiv_dark.png"><img src="assets/readme/btn_arxiv_light.png" height="47" alt="arXiv (soon)"></picture></a>
+  <a href="https://arxiv.org/abs/2612.44502"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/btn_arxiv_dark.png"><img src="assets/readme/btn_arxiv_light.png" height="47" alt="arXiv"></picture></a>
 </p>
 
 <p align="center">
