@@ -58,5 +58,8 @@
   "vq_patch_size": 16384,
   "gs_mask_lambda": 0.0005,
   "sh_mask_lambda": 0.005,
-  "wv_prune_start_iter": 30001
+  "wv_prune_start_iter": 30001,
+
+  "vq_wv_lmbda":  1024,
+  "vq_wv_cbsize": 1024
 }
