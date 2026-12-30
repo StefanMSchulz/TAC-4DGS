@@ -208,11 +208,13 @@ python validation.py --model_path output/n3v/coffee_martini/lev4 \
 ## Citation
 
 ```bibtex
-@inproceedings{schulz2027tac4dgs,
-  title     = {{TAC-4DGS: Trajectory-Aware Compression for Rate-Distortion Optimized 4D Gaussian Splatting}},
-  author    = {Schulz, Stefan and Edelstein, Fernando and Dr{\"o}ge, Hannah and Klein, Reinhard and Plack, Markus},
-  booktitle = {IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2027},
-  year      = {2027}
+@InProceedings{Schulz_2027_WACV,
+    author    = {Schulz, Stefan and Edelstein, Fernando and Dr\"oge, Hannah and Klein, Reinhard and Plack, Markus},
+    title     = {TAC-4DGS: Trajectory-Aware Compression for Rate-Distortion Optimized 4D Gaussian Splatting},
+    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+    month     = {January},
+    year      = {2027},
+    pages     = {5735-5744}
 }
 ```
 
